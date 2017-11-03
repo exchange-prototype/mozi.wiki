@@ -1,1 +1,1 @@
-转发请注明原始地址 https://github.com/exchange-prototype/mozi/blob/master/doc/translations/white-paper-cn.md
+转发请注明原始地址 https://github.com/exchange-prototype/mozi/wiki
